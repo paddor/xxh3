@@ -1,0 +1,19 @@
+[package]
+name    = "xxh3"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name       = "xxh3"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Pure-Rust XXH3 implementation. The `xxh3` feature enables both the
+# one-shot `xxh3_64` / `xxh3_128` functions and the streaming `Xxh3`
+# / `Xxh3_128` structs that back our Digest::Base-compatible hashers.
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+magnus      = "0.8"
+rb-sys      = "0.9"
+
+[build-dependencies]
+rb-sys = "0.9"

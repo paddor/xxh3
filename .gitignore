@@ -1,0 +1,9 @@
+/bench/*.txt
+/Gemfile.lock
+/pkg/
+/coverage/
+/target/
+/lib/**/*.so
+/lib/**/*.bundle
+/tmp/
+*.gem
