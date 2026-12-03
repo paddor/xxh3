@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Drop the unused `rb-sys` build dependency, which cargo 1.100 warns
+  about.
+
 ## 0.1.0 (2026-04-19)
 
 Initial release.
